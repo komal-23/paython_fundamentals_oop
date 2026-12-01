@@ -25,6 +25,7 @@ language fundamentals and object-oriented programming concepts.
 |   |-- ClassAndObject.py
 |   |-- ClassAndObject1.py
 |   `-- Inheritance.py
+|   |--DunderMethod.py
 |-- Calculator.py
 |-- FindOddEven.py
 |-- LoopAndConditions.py
@@ -40,6 +41,7 @@ Some of the available exercises include:
 | `oops/ClassAndObject.py` | Calculates the average of a student's marks |
 | `oops/ClassAndObject1.py` | Calculates a circle's area and perimeter |
 | `oops/AbstractionAndEncapsulation.py` | Demonstrates account balance operations |
+| `oops/DunderMethod.py` | Demonstrates Dunder operation (>) |
 | `Calculator.py` | Performs basic calculator operations |
 | `LoopAndConditions.py` | Demonstrates Python loops and conditions |
 | `Recuression.py` | Demonstrates recursion |
