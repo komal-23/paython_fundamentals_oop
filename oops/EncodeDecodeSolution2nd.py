@@ -6,22 +6,20 @@ def three_char():
 
 def encoded_fun(str1):
     encoded_string = []
-    for word in str1:
+    for word in str1.split():
         if len(word) <= 3:
             encoded_string.append(word[::-1])
         else:
-            encoded_string.append(three_char() + word.[1:] + word[0] + three_char())
+            encoded_string.append(three_char() + word[1:] + word[0] + three_char())
     return " ".join(encoded_string)
 
 def decoded_fun(str1):
     decoded_string = []
-    for word in str1.split(""):
+    for word in str1.split():
         if len(word) <= 3:
            decoded_string.append(word[::-1])
         else:
-            decoded_string.append(word[-4] + word[3,-4])
-           
-        decoded_string.append(word)
+            decoded_string.append(word[-4] + word[3:-4])
     return " ".join(decoded_string)
 
 str1 = input("Enter message to encode:\n")
