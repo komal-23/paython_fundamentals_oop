@@ -12,4 +12,4 @@ class Student:
 
 s1 = Student("komal",[90,89,98])
 
-print("Average score is",s1.getAverage())
+print("Average score is",s1.getAverage()) 
